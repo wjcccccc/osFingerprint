@@ -1,0 +1,16 @@
+{
+  "os": {
+    "family": "macOS",
+    "platform": "macOS",
+    "platformVersion": "14.2.1",
+    "architecture": "arm64",
+    "bitness": "64",
+    "model": "Apple M1",
+    "ua": null,
+    "uaFullVersion": null
+  },
+  "hw": {
+    "ramGB": 8.0,
+    "cores": 8
+  }
+}

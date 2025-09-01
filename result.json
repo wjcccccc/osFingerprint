@@ -1,0 +1,39 @@
+{
+  "os": {
+    "family": "macOS",
+    "platform": "macOS",
+    "platformVersion": "14.2.1",
+    "architecture": "arm64",
+    "bitness": "64",
+    "model": "Apple M1",
+    "ua": null,
+    "uaFullVersion": null
+  },
+  "hw": {
+    "ramGB": 8.0,
+    "cores": 8
+  },
+  "probe": {
+    "target_input": "127.0.0.1",
+    "target_ip": "127.0.0.1",
+    "ports_tried": [
+      443,
+      80,
+      22
+    ],
+    "ok": true,
+    "error": null,
+    "used_port": 443,
+    "reply_ttl": 64,
+    "reply_window": 0,
+    "df": false,
+    "tos": 0,
+    "init_bucket": 64,
+    "label": "Unix-like (Linux/macOS/BSD/Android)"
+  },
+  "meta": {
+    "timestamp": 1756713139,
+    "script": "collect_sys_net.py",
+    "scapy_available": true
+  }
+}
